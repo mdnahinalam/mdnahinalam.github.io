@@ -13,7 +13,7 @@ about:
   image-shape: round
   links:
     - icon: envelope
-      href: mailto:nahinalam29@gmail.com
+      href: mailto:nahin.cu.ocean@gmail.com
     - icon: linkedin
       href: https://www.linkedin.com/in/md-nahin-alam/
     - text: "<img src='images/researchgate.svg' style='height:1em; vertical-align:middle;'> "
@@ -23,26 +23,44 @@ about:
 ::: content-section
 ## About Me
 
-Hello there! I am Md Nahin Alam, currently pursuing my Master's degree in the [Department of Oceanography](https://cu.ac.bd/oceanography/) at the [University of Chittagong](https://cu.ac.bd).
+Hello there! I am Md Nahin Alam, an oceanographer based in Chattogram, Bangladesh, working in satellite oceanography and ocean color remote sensing. My research focuses on phytoplankton dynamics and bloom phenology, ocean biogeochemistry, and the physical drivers of marine ecosystem variability, combining satellite observations, in situ measurements and ocean model simulations.
 
-I recently completed my B.Sc. (Honors) in Oceanography with an undergraduate thesis focusing on **phytoplankton dynamics and their response to marine heatwaves** in the Bay of Bengal.
+I completed my **M.S. in Oceanography** (2026) at the [Department of Oceanography](https://cu.ac.bd/oceanography/), [University of Chittagong](https://cu.ac.bd). For my thesis I developed [**PhenoPhyto**](https://pypi.org/project/PhenoPhyto), an open-source Python and R package for standardized detection of phytoplankton bloom phenology from ocean color remote sensing data. I also hold a **B.Sc. in Oceanography** from the same department, with an undergraduate thesis on phytoplankton variability in response to extreme sea surface temperature in the Bay of Bengal.
 
-## Professional Experience
+## Honors
 
-I serve as a **Research Assistant** at the [Center for Advanced Research and Innovation (CARI)](https://www.facebook.com/profile.php?id=61565725839487), where my responsibilities include: - Conducting data analysis - Preparing research reports - Participating in field work
+-   **James E. Cloern Early Career Publication Honor** (2026), Association for the Sciences of Limnology and Oceanography (ASLO)
+-   **National Science and Technology (NST) Fellowship** (FY 2025–2026), Ministry of Science and Technology, Bangladesh
+
+## Research Experience
+
+I am a part-time **Research Associate** at the [Center for Advanced Research and Innovation (CARI)](https://www.facebook.com/profile.php?id=61565725839487), Chattogram, where I:
+
+-   Analyze long-term satellite, reanalysis and model-derived datasets, including time-series, climatological, anomaly and phenology analyses
+-   Build analysis workflows in R, Python and GIS tools for environmental and climate data
+-   Produce figures, technical documentation and research reports
+-   Take part in coastal field visits and environmental data collection
+
+Earlier, I worked as a **Research Assistant** at the Institute of Marine Sciences, University of Chittagong (2019–2020).
 
 ## Research Interests
 
-My primary research interests include: - Ocean color remote sensing techniques - Applications of remote sensing in optical oceanography - Phytoplankton dynamics - Marine heatwave impacts
+-   Satellite oceanography and ocean color remote sensing
+-   Phytoplankton dynamics and bloom phenology
+-   Ocean biogeochemistry and carbon cycling
+-   Southern Ocean physics and climate dynamics
+-   Physical drivers of marine ecosystem variability
+-   Ocean biogeochemical modeling
+-   Integrating satellite observations, in situ measurements and ocean model simulations
 
 ## Technical Skills
 
--   **Programming Languages:** R, Python
--   **Remote Sensing Tools:** Google Earth Engine, SEADAS
--   **GIS Software:** ArcGIS Pro, QGIS
--   **Data Visualization:** ggplot2, Plotly, Matplotlib
+-   **Programming:** Python (pandas, xarray, NumPy), R (tidyverse, terra, sf, ncdf4), Google Earth Engine, Linux
+-   **Numerical modeling:** CROCO regional ocean model (Bay of Bengal setup, grid and forcing preparation, simulation, output analysis)
+-   **Remote sensing and GIS:** SeaDAS, SNAP, ArcGIS Pro, QGIS
+-   **Analysis:** time-series and anomaly analysis, extreme-event detection, wavelet analysis, spatial correlation and hotspot analysis, geostatistics, machine learning (support vector machines)
 
 ## Teaching Experience
 
-I conduct courses on: - Statistics and Data Science in R - Data Visualization in R - Spatial Data Science in R - Data Analysis with Python - Spatial analysis in ArcGIS Pro/QGIS
+I teach R programming, data analysis, statistical modeling, GIS and scientific data visualization to students and early-career researchers. I am a resource person at the National Union of Research Organization (Dhaka), and I have led training at the Hydro-Climate and Ocean Centre (Dhaka), the Faculty of Marine Sciences and Fisheries (University of Chittagong) and Chittagong Veterinary and Animal Sciences University. See [Teaching](teaching.qmd) for details.
 :::

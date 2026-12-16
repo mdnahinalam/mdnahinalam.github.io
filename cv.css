@@ -1,88 +1,37 @@
-/* Base font and layout */
-.cv-section {
-  max-width: 850px;
-  margin: auto;
-  padding: 2rem 1.5rem;
-  font-family: 'Inter', 'Segoe UI', sans-serif;
-  line-height: 1.75;
-  font-size: 1.05rem;
-  color: #2c2c2c;
+/* CV page: entry title on the left, date on the right */
+.cv-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+  margin-top: 1.25rem;
 }
 
-/* Section headers */
-.cv-section h2 {
-  font-size: 1.6rem;
-  font-weight: 700;
-  border-bottom: 2px solid #ddd;
-  padding-bottom: 0.4rem;
-  margin-top: 2.5rem;
-  margin-bottom: 1.2rem;
-  color: #1a1a1a;
+.cv-head p {
+  margin: 0;
 }
 
-/* Bold line titles (e.g. degrees, roles) */
-.cv-section strong {
-  font-weight: 600;
-  display: inline-block;
-  margin-bottom: 0.2rem;
+.cv-date {
+  color: var(--bs-secondary-color);
+  white-space: nowrap;
 }
 
-/* Subtexts like universities, places */
-.cv-section em {
+/* Organisation / place line under an entry title */
+.cv-sub {
   display: block;
-  font-style: normal;
-  color: #666;
+  font-style: italic;
+  color: var(--bs-secondary-color);
   margin-bottom: 0.3rem;
 }
 
-/* Publication links */
-.cv-section a {
-  color: #0077cc;
-  font-weight: 500;
-  text-decoration: none;
+/* Publications with a hanging indent */
+.cv-pub p {
+  padding-left: 1.75em;
+  text-indent: -1.75em;
+  margin-bottom: 0.6rem;
 }
 
-.cv-section a:hover {
-  text-decoration: underline;
-}
-
-/* Project details, bullets, etc. */
-.cv-section ul {
-  margin-top: 0.5rem;
-  padding-left: 1.2rem;
-  list-style: disc;
-}
-
-/* Key-value skill lists */
-.cv-section .skills span {
-  display: block;
-  margin-bottom: 0.2rem;
-}
-
-/* -------------------------
-   DARK MODE STYLING
-------------------------- */
-body.body-dark .cv-section {
-  color: #e0e0e0;
-}
-
-body.body-dark .cv-section h2 {
-  color: #ffffff;
-  border-color: #444;
-}
-
-body.body-dark .cv-section strong {
-  color: #ffffff;
-}
-
-body.body-dark .cv-section em {
-  color: #bbbbbb;
-}
-
-body.body-dark .cv-section a {
-  color: #80cfff;
-}
-
-body.body-dark ul {
-  color: #dddddd;
+.cv-pub a {
+  word-break: break-all;
 }
