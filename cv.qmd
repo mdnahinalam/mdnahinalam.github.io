@@ -1,4 +1,5 @@
 ---
+title: "Curriculum Vitae"
 format: 
    html:
      theme:
@@ -6,61 +7,237 @@ format:
        dark: [flatly, darkly]
      code-link: false
      code-tools: false
+     css: cv.css
 ---
+
+## Research Interests
+
+Satellite oceanography and ocean color remote sensing; phytoplankton dynamics and bloom phenology; ocean biogeochemistry and carbon cycling; Southern Ocean physics and climate dynamics; physical drivers of marine ecosystem variability; ocean biogeochemical modeling; integration of satellite observations, in situ measurements, and ocean model simulations.
 
 ## Education
 
-**Bachelor of Science in Oceanography**\
-University of Chittagong
+::: cv-head
+**M.S. in Oceanography**, University of Chittagong, Bangladesh
 
-## Research Experience
+[May 2025 – May 2026]{.cv-date}
+:::
 
-**Research Assistant**\
-Center for Advanced Research and Innovation (CARI)\
-November 2024 – Present
+**Thesis:** Development of an Open-Source Python and R Package (*PhenoPhyto*) for Standardized Phytoplankton Phenology Detection from Ocean Color Remote Sensing Data\
+**Supervisor:** Md. Enamul Hoque, Associate Professor\
+**Co-supervisor:** Md. Atiqul Islam Mondal, Assistant Professor
 
-### Responsibilities
+::: cv-head
+**B.Sc. in Oceanography**, University of Chittagong, Bangladesh
 
--   Conduct data analysis using R and Python to support oceanographic research.
+[January 2019 – April 2025]{.cv-date}
+:::
 
--   Prepare research reports on marine environmental studies.
-
--   Participate in fieldwork for data collection in coastal regions.
+**Thesis:** Assessing Phytoplankton Variability in Response to the Extreme Sea Surface Temperature in the Bay of Bengal: An Approach of Satellite Oceanography\
+**Supervisor:** Md. Enamul Hoque, Associate Professor
 
 ## Publications
 
-**Co-authored Article**\
-Mehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, **Md Nahin Alam**, Ataher Ali (2024).\
-"Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh."\
-*Environ Sci Pollut Res* 31, 25329–25341 (2024).\
-DOI: [10.1007/s11356-024-32792-2](https://link.springer.com/article/10.1007/s11356-024-32792-2)
+::: cv-pub
+Hassan, M. L., Hoque, M. E., **Alam, M. N.**, Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing. *Continental Shelf Research*, 105663. <https://doi.org/10.1016/j.csr.2026.105663>
 
-## Ongoing Projects
+Hasan, M., Hassan, L., Abdullah Al, M., Kamal, A. H. M., Idris, M. H., Hoque, M. Z., **Alam, M. N.**, & Ali, A. (2024). Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh. *Environmental Science and Pollution Research*, 31(17), 25329–25341. <https://doi.org/10.1007/s11356-024-32792-2>
+:::
 
--   ***PhenoPhyto***- Developing a Python and R Library for Detecting Phytoplankton Blooms from Remote Sensing Data
+## Manuscripts Submitted / In Preparation
 
--   Assessing Phytoplankton Variability in Response to The Extreme Sea Surface Temperature in the Bay of Bengal: An Approach of Satellite Oceanography
+::: cv-pub
+**Alam, M. N.**, Nath, B., Yu, Z., Wang, Z., Abin, T., Mehjabin, S., Ibrahim, M., Shanto, M. R., Mim, Z., Mim, S., & Acharjee, S. (2026). Multi-Parameter Induced Spatio-Temporal Variability Analyses of Six Major Cyclonic Events (1991–2023) in the Bay of Bengal. \[**Under review** at *Tropical Cyclone Research and Review*\].
 
--   Comprehensive Assessment of Marine Biodiversity Vulnerability in Bangladesh’s Coastal Regions.
+**Alam, M. N.**, Hoque, M. E., & Hassan, M. L. (2026). Response of phytoplankton to extreme sea surface temperatures in the Bay of Bengal. \[**In preparation**\].
+:::
+
+## Conference Presentations
+
+::: cv-pub
+**Alam, M. N.**, Hoque, M. E., Hassan, M. L., & Das, M. K. (2026). PhenoPhyto: a Python and R package for automated detection and visualization of phytoplankton bloom phenology. World Ocean Science Congress 2026, CSIR-NIO, Goa, India. Paper presentation.
+
+**Alam, M. N.**, Hoque, M. E., & Hassan, M. L. (2026). Assessing phytoplankton variability in response to the extreme sea surface temperature in the Bay of Bengal: an approach of satellite oceanography. ASLO-SIL Joint Meeting, Montreal, Canada. Paper presentation.
+
+Hassan, M. L., Hoque, M. E., **Alam, M. N.**, & Ibrahim, M. (2024). Understanding fishing prospects: satellite-based evaluation of phytoplankton phenology in the northern Bay of Bengal. ICO 2024, Bangladesh Oceanographic Research Institute. Poster presentation.
+:::
 
 ## Technical Skills
 
-**Programming:** R, Python, Google Earth Engine\
-**GIS/Remote Sensing:** SeaDAS, QGIS, ArcGIS, ArcGIS Pro\
-**Languages:** Bengali (Native), English (Intermediate)
+**Programming:** Python (Advanced: pandas, xarray, NumPy); R (Advanced: tidyverse, terra, sf, ncdf4); open-source package development (*PhenoPhyto*); Google Earth Engine; Linux.\
+**Numerical modeling:** CROCO – regional model setup for the Bay of Bengal, grid and forcing preparation, simulation, output analysis.\
+**Data:** satellite, reanalysis and model-derived datasets; multi-decadal gridded time series; NetCDF handling.\
+**Analysis:** time-series and anomaly analysis, extreme-event detection, spatial correlation and hotspot analysis, wavelet analysis, climatological analysis, geostatistics, statistical analysis, data visualization.\
+**Machine learning:** support vector machines; ML applied to environmental and oceanographic datasets.\
+**Remote sensing and GIS:** SeaDAS, SNAP, ArcGIS Pro, QGIS.\
+**Field and laboratory:** coastal and marine fieldwork, water quality monitoring, sample and data collection.
 
-## Achievements
+## Computer Software
 
-**USAID Climate Action Campaign**\
-Team Leader (Team-CUNC) \| February 2023 – June 2023\
-- Led conservation project: *"Saving Mother Nature, Saving Us: Youth Leadership in Conservation"*\
-- Produced thematic maps and presentations on climate resilience
+::: cv-head
+***PhenoPhyto*** – open-source Python and R package
 
-**Intra CU Blog Writing Competition 2020**\
-5th Position \| August 2020\
-- Topic: *Aqua-Fi: Underwater Wireless Optical Communication System*
+[2026]{.cv-date}
+:::
 
-## Leadership
+Standardized detection and visualization of phytoplankton bloom phenology from ocean color time series, developed as M.S. thesis work to address inconsistent phenology metric definitions across studies. Available at <https://pypi.org/project/PhenoPhyto>.
 
-**Chittagong University Nature Club (CUNC)**\
-General Secretary \| November 2023 – Present
+## Research Experience
+
+::: cv-head
+**Research Associate** (Part-time, 5 hours/week)
+
+[November 2024 – Present]{.cv-date}
+:::
+
+[Center for Advanced Research and Innovation (CARI), a non-governmental research center, Chattogram, Bangladesh]{.cv-sub}
+
+-   Analyze long-term satellite, reanalysis and model-derived datasets, including time-series, climatological, anomaly and phenology analyses.
+-   Build analysis workflows in R, Python and GIS tools for environmental and climate data.
+-   Produce figures, technical documentation and reporting for research outputs and internal use.
+-   Participate in coastal field visits, assisting with environmental data collection and technical support.
+
+::: cv-head
+**Research Assistant**
+
+[March 2019 – July 2020]{.cv-date}
+:::
+
+[Institute of Marine Sciences, University of Chittagong, Chattogram, Bangladesh]{.cv-sub}
+
+**Principal Investigator (PI):** Professor Aysha Akhtar\
+**Project Title:** Production of Acid Silages from Animal Wastes for Utilization in the Diet of Nile Tilapia (*Oreochromis niloticus*)\
+**Funding Agency:** Research & Publication Cell, University of Chittagong, Chattogram, Bangladesh
+
+-   Conducted field sampling, maintained experimental records, and assisted in laboratory work for a study on acid silages from animal wastes in Nile tilapia diet formulation.
+-   Organized, cleaned, and processed experimental datasets for statistical analysis.
+-   Performed hypothesis testing in R using t-tests, ANOVA, and chi-square tests, and contributed to the interpretation of research findings.
+
+## Teaching Experience
+
+::: cv-head
+**Resource Person** (Part-time, 6 hours/week)
+
+[January 2026 – Present]{.cv-date}
+:::
+
+[National Union of Research Organization, Dhaka, Bangladesh]{.cv-sub}
+
+-   Conducted 15 training sessions for 30 participants, including undergraduate and postgraduate students and early-career researchers, covering R programming, data analysis, statistical modeling, and data visualization.
+-   Guided participants in applying R to research datasets through hands-on exercises.
+
+::: cv-head
+**Resource Person** (Part-time, 4 hours/week)
+
+[January 2026 – August 2026]{.cv-date}
+:::
+
+[Hydro-Climate and Ocean Centre, Dhaka, Bangladesh]{.cv-sub}
+
+-   Conducted 13 training sessions for 20 participants, covering R programming, hydroclimatic and oceanographic data analysis, GIS, and scientific data visualization.
+-   Guided participants in processing NetCDF, GeoTIFF, and CSV datasets, performing spatiotemporal analysis, and conducting hands-on research projects using real-world datasets.
+
+::: cv-head
+**Trainer**
+
+[August 2023]{.cv-date}
+:::
+
+[Faculty of Marine Sciences and Fisheries, University of Chittagong]{.cv-sub}
+
+-   Trained 15 undergraduate and graduate students through 12 classes on data analysis, scientific visualization, and spatial mapping using R and ArcGIS Pro.
+-   Provided practical demonstrations and exercises on the application of programming and GIS tools in marine science research.
+
+::: cv-head
+**Graduate Mentor**
+
+[February 2023]{.cv-date}
+:::
+
+[Department of Aquaculture, Chittagong Veterinary and Animal Sciences University]{.cv-sub}
+
+-   Mentored 10 Master's students in R programming, with a focus on environmental data processing, statistical analysis, and visualization.
+-   Assisted students in applying R to their research datasets through practical exercises and individual guidance.
+
+## Numerical Modeling and Computational Training
+
+::: cv-head
+**Fundamentals of Ocean Forecasting**
+
+[27 July 2026 – 20 September 2026]{.cv-date}
+:::
+
+[Led by the ICMPA-UNESCO Chair (Université d'Abomey-Calavi, Benin) and the Gulf of Guinea Ocean Sciences Summer School (GGOSSS) in collaboration with the OceanPrediction DCC]{.cv-sub}
+
+::: cv-head
+**Oceanic Regional Modeling with CROCO-ROMS**
+
+[November 2024]{.cv-date}
+:::
+
+[Institutional Quality Assurance Cell (IQAC), University of Chittagong – in person]{.cv-sub}
+
+::: cv-head
+**Ocean Numerical Modelling and AI/ML Applications to Earth Sciences**
+
+[October 2025]{.cv-date}
+:::
+
+[International Training Centre for Operational Oceanography (ITCOocean), India]{.cv-sub}
+
+::: cv-head
+**Visualization of Oceanographic Data using Open-Source Tools**
+
+[September 2025]{.cv-date}
+:::
+
+[International Training Centre for Operational Oceanography (ITCOocean), India]{.cv-sub}
+
+::: cv-head
+**Advanced Statistical Techniques for Environment and Geoscience**
+
+[August 2025]{.cv-date}
+:::
+
+[Department of Oceanography, University of Chittagong – in person]{.cv-sub}
+
+::: cv-head
+**CS106A Programming Methodologies**
+
+[April – June 2024]{.cv-date}
+:::
+
+[Stanford University]{.cv-sub}
+
+## Awards and Service
+
+::: cv-head
+**James E. Cloern Early Career Publication Honor**
+
+[2026]{.cv-date}
+:::
+
+[Association for the Sciences of Limnology and Oceanography (ASLO)]{.cv-sub}
+
+::: cv-head
+**National Science and Technology (NST) Fellowship**
+
+[FY 2025–2026]{.cv-date}
+:::
+
+[Ministry of Science and Technology, Bangladesh]{.cv-sub}
+
+::: cv-head
+**General Secretary**
+
+[November 2023 – November 2025]{.cv-date}
+:::
+
+[Chittagong University Nature Club (CUNC)]{.cv-sub}
+
+## Additional Certifications
+
+Introduction to Remote Sensing, Geo University (2021); Introduction to Lidar, NOAA (2020); Python Programming, DataCamp (2023); R Essentials, IBM (2020); Cartography, ESRI (2024).
+
+## References
+
+Available upon request.

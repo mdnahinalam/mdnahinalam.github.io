@@ -11,47 +11,61 @@ format:
       - research.css
 ---
 
-## 2026
+## Journal Articles
 
 ::: publication
-Hassan, M. L., Hoque, M. E., <b>Alam, M. N.</b>, Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing — <span style="color:darkblue; font-weight:bold;">Continental Shelf Research, 105663</span>. https://doi.org/10.1016/j.csr.2026.105663
-:::
-
-
-## 2025
-
-::: publication
-Md Leion Hassan, Md. Enamul Hoque, <b>Md Nahin Alam</b>, Md. Ibrahim, Sheikh Aftab Uddin, Abdullah Al Mamun (2024). Climate variability and nutrients availability drove phytoplankton bloom phenology in the northern Bay of Bengal: a nineteen years study from satellite data — <span style="color:darkblue; font-weight:bold;">Manuscript submitted</span>.
-:::
-
-## 2024
-
-::: publication
-Mehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, <b>Nahin Alam</b>, Ataher Ali (2024). Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh.\
-<em>Environmental Science and Pollution Research</em>, 31, 25329–25341 (2024).\
-<a href="https://www.researchgate.net/publication/378860079_Human_intervention_caused_massive_destruction_of_the_second_largest_mangrove_forest_Chakaria_Sundarbans_Bangladesh" target="_blank">PDF</a>
+Hassan, M. L., Hoque, M. E., <b>Alam, M. N.</b>, Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing. <em>Continental Shelf Research</em>, 105663.\
+<a href="https://doi.org/10.1016/j.csr.2026.105663" target="_blank">DOI: 10.1016/j.csr.2026.105663</a>
 :::
 
 ::: publication
-**Poster**
+Hasan, M., Hassan, L., Abdullah Al, M., Kamal, A. H. M., Idris, M. H., Hoque, M. Z., <b>Alam, M. N.</b>, & Ali, A. (2024). Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh. <em>Environmental Science and Pollution Research</em>, 31(17), 25329–25341.\
+<a href="https://doi.org/10.1007/s11356-024-32792-2" target="_blank">DOI: 10.1007/s11356-024-32792-2</a> · <a href="https://www.researchgate.net/publication/378860079_Human_intervention_caused_massive_destruction_of_the_second_largest_mangrove_forest_Chakaria_Sundarbans_Bangladesh" target="_blank">PDF</a>
+:::
 
-Leion Hassan, Md. Enamul Hoque, <b>Nahin Alam</b>, Md. Ibrahim (2024). Understanding Fishing Prospects: Satellite-Based Evaluation of Phytoplankton Phenology in the Northern Bay of Bengal.\
-Conference: ICO 2024: International Conference on OceanographyAt: Bangladesh Oceanographic Research Institute, Bangladesh.\
+## Manuscripts Submitted / In Preparation
+
+::: publication
+<b>Alam, M. N.</b>, Nath, B., Yu, Z., Wang, Z., Abin, T., Mehjabin, S., Ibrahim, M., Shanto, M. R., Mim, Z., Mim, S., & Acharjee, S. (2026). Multi-parameter induced spatio-temporal variability analyses of six major cyclonic events (1991–2023) in the Bay of Bengal. **Under review** at <em>Tropical Cyclone Research and Review</em>.
+:::
+
+::: publication
+<b>Alam, M. N.</b>, Hoque, M. E., & Hassan, M. L. (2026). Response of phytoplankton to extreme sea surface temperatures in the Bay of Bengal. **In preparation**.
+:::
+
+## Software
+
+::: publication
+**PhenoPhyto** — open-source Python and R package (2026)
+
+Standardized detection and visualization of phytoplankton bloom phenology from ocean color time series. Developed as my M.S. thesis work to address inconsistent phenology metric definitions across studies.\
+<a href="https://pypi.org/project/PhenoPhyto" target="_blank">PhenoPhyto on PyPI</a>
+:::
+
+## Conference Presentations
+
+::: publication
+**Paper presentation**
+
+<b>Alam, M. N.</b>, Hoque, M. E., Hassan, M. L., & Das, M. K. (2026). PhenoPhyto: a Python and R package for automated detection and visualization of phytoplankton bloom phenology. World Ocean Science Congress 2026, CSIR-NIO, Goa, India.
+:::
+
+::: publication
+**Paper presentation**
+
+<b>Alam, M. N.</b>, Hoque, M. E., & Hassan, M. L. (2026). Assessing phytoplankton variability in response to the extreme sea surface temperature in the Bay of Bengal: an approach of satellite oceanography. ASLO-SIL Joint Meeting, Montreal, Canada.
+:::
+
+::: publication
+**Poster presentation**
+
+Hassan, M. L., Hoque, M. E., <b>Alam, M. N.</b>, & Ibrahim, M. (2024). Understanding fishing prospects: satellite-based evaluation of phytoplankton phenology in the northern Bay of Bengal. ICO 2024: International Conference on Oceanography, Bangladesh Oceanographic Research Institute.\
 <a href="https://www.researchgate.net/publication/377759712_Understanding_Fishing_Prospects_Satellite-Based_Evaluation_of_Phytoplankton_Phenology_in_the_Northern_Bay_of_Bengal" target="_blank">PDF</a>
 :::
 
-## 2022
-
 ::: publication
-**Conference Paper**
+**Conference paper**
 
-Mehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, <b>Nahin Alam</b>, Ataher Ali (2022). Human interaction caused land cover changes of Chakaria Sundarban mangrove forest in Bangladesh: a fifty-years study (2022).\
+Mehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, <b>Nahin Alam</b>, Ataher Ali (2022). Human interaction caused land cover changes of Chakaria Sundarban mangrove forest in Bangladesh: a fifty-years study.\
 <a href="https://www.researchgate.net/publication/362837157_Human_interaction_caused_land_cover_changes_of_Chakaria_Sundarban_mangrove_forest_in_Bangladesh_a_fifty-years_study" target="_blank">PDF</a>
 :::
-
-
-
-
-
-
-

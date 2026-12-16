@@ -41,3 +41,9 @@ a:hover {
   text-decoration: none;
 }
 
+
+/* Show bullets for lists inside the page body */
+#quarto-document-content ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+}

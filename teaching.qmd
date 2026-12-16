@@ -8,28 +8,43 @@ css: teaching.css
 
 ## Teaching Profile
 
-I enjoy teaching technical subjects that blend theory with real-world applications. My focus is on creating accessible, interactive learning experiences for diverse learners—whether in the classroom or across continents.
+I enjoy teaching technical subjects that blend theory with real-world applications. My focus is on creating accessible, interactive learning experiences for diverse learners—whether in the classroom or across continents. I teach R programming, data analysis, statistical modeling, GIS, and scientific data visualization to undergraduate and postgraduate students and early-career researchers.
 
-## Workshops & Trainings
+## Teaching Experience
 
-### 📍 R Workshop at Chattogram Veterinary and Animal Sciences University (CVASU)  
-**Topic**: Data Analysis and Data Visualization in R  
-**Format**: 2-day intensive hands-on workshop  
+### 📍 Resource Person — National Union of Research Organization, Dhaka
+**Period**: January 2026 – Present (part-time, 6 hours/week)  
+**Audience**: Undergraduate and postgraduate students, early-career researchers  
+**Focus**: R programming, data analysis, statistical modeling, data visualization
+
+-   Conducted 15 training sessions for 30 participants.
+-   Guided participants in applying R to research datasets through hands-on exercises.
+
+### 🌊 Resource Person — Hydro-Climate and Ocean Centre, Dhaka
+**Period**: January 2026 – August 2026 (part-time, 4 hours/week)  
+**Focus**: R programming, hydroclimatic and oceanographic data analysis, GIS, scientific data visualization
+
+-   Conducted 13 training sessions for 20 participants.
+-   Guided participants in processing NetCDF, GeoTIFF and CSV datasets, performing spatiotemporal analysis, and conducting hands-on research projects using real-world datasets.
+
+### 🌍 Trainer — Faculty of Marine Sciences and Fisheries (FMSF), University of Chittagong
+**Period**: August 2023  
 **Audience**: Undergraduate and graduate students  
-**Focus**: Tidyverse, ggplot2, real datasets, project-based learning
+**Focus**: Data analysis, scientific visualization, and spatial mapping using R and ArcGIS Pro
 
-### 🌍 GIS, Remote Sensing & R Training at Faculty of Marine Sciences and Fisheries (FMSF), University of Chittagong
-**Topic**: Integrating Spatial Data with Analytical Techniques  
-**Format**: Professional training series  
-**Audience**: Undergraduate and graduate students  
-**Focus**: ArcGIS, raster/vector processing, data analysis in R
+-   Trained 15 students through 12 classes.
+-   Provided practical demonstrations and exercises on applying programming and GIS tools in marine science research.
 
-### 🌐 Online Teaching  
+### 📍 Graduate Mentor — Department of Aquaculture, Chattogram Veterinary and Animal Sciences University (CVASU)
+**Period**: February 2023  
+**Audience**: Master's students  
+**Focus**: R programming for environmental data processing, statistical analysis, and visualization
+
+-   Mentored 10 Master's students in R programming.
+-   Assisted students in applying R to their own research datasets through practical exercises and individual guidance.
+
+### 🌐 Online Teaching
 **Topic**: R for Beginners, Data Cleaning, and Visual Communication  
 **Format**: Online sessions with international participants  
 **Audience**: Learners from Europe, Southeast Asia, and North America  
 **Focus**: Personalized training, live coding, reproducibility
-
-
-
-

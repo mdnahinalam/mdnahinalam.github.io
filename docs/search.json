@@ -11,14 +11,14 @@
     "href": "index.html",
     "title": "Md Nahin Alam",
     "section": "",
-    "text": "Hello there! I am Md Nahin Alam, currently pursuing my Master’s degree in the Department of Oceanography at the University of Chittagong.\nI recently completed my B.Sc. (Honors) in Oceanography with an undergraduate thesis focusing on phytoplankton dynamics and their response to marine heatwaves in the Bay of Bengal.\n\n\n\nI serve as a Research Assistant at the Center for Advanced Research and Innovation (CARI), where my responsibilities include: - Conducting data analysis - Preparing research reports - Participating in field work\n\n\n\nMy primary research interests include: - Ocean color remote sensing techniques - Applications of remote sensing in optical oceanography - Phytoplankton dynamics - Marine heatwave impacts\n\n\n\n\nProgramming Languages: R, Python\nRemote Sensing Tools: Google Earth Engine, SEADAS\nGIS Software: ArcGIS Pro, QGIS\nData Visualization: ggplot2, Plotly, Matplotlib\n\n\n\n\nI conduct courses on: - Statistics and Data Science in R - Data Visualization in R - Spatial Data Science in R - Data Analysis with Python - Spatial analysis in ArcGIS Pro/QGIS"
+    "text": "Hello there! I am Md Nahin Alam, an oceanographer based in Chattogram, Bangladesh, working in satellite oceanography and ocean color remote sensing. My research focuses on phytoplankton dynamics and bloom phenology, ocean biogeochemistry, and the physical drivers of marine ecosystem variability, combining satellite observations, in situ measurements and ocean model simulations.\nI completed my M.S. in Oceanography (2026) at the Department of Oceanography, University of Chittagong. For my thesis I developed PhenoPhyto, an open-source Python and R package for standardized detection of phytoplankton bloom phenology from ocean color remote sensing data. I also hold a B.Sc. in Oceanography from the same department, with an undergraduate thesis on phytoplankton variability in response to extreme sea surface temperature in the Bay of Bengal.\n\n\n\n\nJames E. Cloern Early Career Publication Honor (2026), Association for the Sciences of Limnology and Oceanography (ASLO)\nNational Science and Technology (NST) Fellowship (FY 2025–2026), Ministry of Science and Technology, Bangladesh\n\n\n\n\nI am a part-time Research Associate at the Center for Advanced Research and Innovation (CARI), Chattogram, where I:\n\nAnalyze long-term satellite, reanalysis and model-derived datasets, including time-series, climatological, anomaly and phenology analyses\nBuild analysis workflows in R, Python and GIS tools for environmental and climate data\nProduce figures, technical documentation and research reports\nTake part in coastal field visits and environmental data collection\n\nEarlier, I worked as a Research Assistant at the Institute of Marine Sciences, University of Chittagong (2019–2020).\n\n\n\n\nSatellite oceanography and ocean color remote sensing\nPhytoplankton dynamics and bloom phenology\nOcean biogeochemistry and carbon cycling\nSouthern Ocean physics and climate dynamics\nPhysical drivers of marine ecosystem variability\nOcean biogeochemical modeling\nIntegrating satellite observations, in situ measurements and ocean model simulations\n\n\n\n\n\nProgramming: Python (pandas, xarray, NumPy), R (tidyverse, terra, sf, ncdf4), Google Earth Engine, Linux\nNumerical modeling: CROCO regional ocean model (Bay of Bengal setup, grid and forcing preparation, simulation, output analysis)\nRemote sensing and GIS: SeaDAS, SNAP, ArcGIS Pro, QGIS\nAnalysis: time-series and anomaly analysis, extreme-event detection, wavelet analysis, spatial correlation and hotspot analysis, geostatistics, machine learning (support vector machines)\n\n\n\n\nI teach R programming, data analysis, statistical modeling, GIS and scientific data visualization to students and early-career researchers. I am a resource person at the National Union of Research Organization (Dhaka), and I have led training at the Hydro-Climate and Ocean Centre (Dhaka), the Faculty of Marine Sciences and Fisheries (University of Chittagong) and Chittagong Veterinary and Animal Sciences University. See Teaching for details."
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
     "title": "Md Nahin Alam",
     "section": "",
-    "text": "Hello there! I am Md Nahin Alam, currently pursuing my Master’s degree in the Department of Oceanography at the University of Chittagong.\nI recently completed my B.Sc. (Honors) in Oceanography with an undergraduate thesis focusing on phytoplankton dynamics and their response to marine heatwaves in the Bay of Bengal."
+    "text": "Hello there! I am Md Nahin Alam, an oceanographer based in Chattogram, Bangladesh, working in satellite oceanography and ocean color remote sensing. My research focuses on phytoplankton dynamics and bloom phenology, ocean biogeochemistry, and the physical drivers of marine ecosystem variability, combining satellite observations, in situ measurements and ocean model simulations.\nI completed my M.S. in Oceanography (2026) at the Department of Oceanography, University of Chittagong. For my thesis I developed PhenoPhyto, an open-source Python and R package for standardized detection of phytoplankton bloom phenology from ocean color remote sensing data. I also hold a B.Sc. in Oceanography from the same department, with an undergraduate thesis on phytoplankton variability in response to extreme sea surface temperature in the Bay of Bengal."
   },
   {
     "objectID": "index.html#professional-experience",
@@ -32,21 +32,21 @@
     "href": "index.html#research-interests",
     "title": "Md Nahin Alam",
     "section": "",
-    "text": "My primary research interests include: - Ocean color remote sensing techniques - Applications of remote sensing in optical oceanography - Phytoplankton dynamics - Marine heatwave impacts"
+    "text": "Satellite oceanography and ocean color remote sensing\nPhytoplankton dynamics and bloom phenology\nOcean biogeochemistry and carbon cycling\nSouthern Ocean physics and climate dynamics\nPhysical drivers of marine ecosystem variability\nOcean biogeochemical modeling\nIntegrating satellite observations, in situ measurements and ocean model simulations"
   },
   {
     "objectID": "index.html#technical-skills",
     "href": "index.html#technical-skills",
     "title": "Md Nahin Alam",
     "section": "",
-    "text": "Programming Languages: R, Python\nRemote Sensing Tools: Google Earth Engine, SEADAS\nGIS Software: ArcGIS Pro, QGIS\nData Visualization: ggplot2, Plotly, Matplotlib"
+    "text": "Programming: Python (pandas, xarray, NumPy), R (tidyverse, terra, sf, ncdf4), Google Earth Engine, Linux\nNumerical modeling: CROCO regional ocean model (Bay of Bengal setup, grid and forcing preparation, simulation, output analysis)\nRemote sensing and GIS: SeaDAS, SNAP, ArcGIS Pro, QGIS\nAnalysis: time-series and anomaly analysis, extreme-event detection, wavelet analysis, spatial correlation and hotspot analysis, geostatistics, machine learning (support vector machines)"
   },
   {
     "objectID": "index.html#teaching-experience",
     "href": "index.html#teaching-experience",
     "title": "Md Nahin Alam",
     "section": "",
-    "text": "I conduct courses on: - Statistics and Data Science in R - Data Visualization in R - Spatial Data Science in R - Data Analysis with Python - Spatial analysis in ArcGIS Pro/QGIS"
+    "text": "I teach R programming, data analysis, statistical modeling, GIS and scientific data visualization to students and early-career researchers. I am a resource person at the National Union of Research Organization (Dhaka), and I have led training at the Hydro-Climate and Ocean Centre (Dhaka), the Faculty of Marine Sciences and Fisheries (University of Chittagong) and Chittagong Veterinary and Animal Sciences University. See Teaching for details."
   },
   {
     "objectID": "posts/biomes_brazil/index_biomes.html",
@@ -123,14 +123,14 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "I enjoy teaching technical subjects that blend theory with real-world applications. My focus is on creating accessible, interactive learning experiences for diverse learners—whether in the classroom or across continents."
+    "text": "I enjoy teaching technical subjects that blend theory with real-world applications. My focus is on creating accessible, interactive learning experiences for diverse learners—whether in the classroom or across continents. I teach R programming, data analysis, statistical modeling, GIS, and scientific data visualization to undergraduate and postgraduate students and early-career researchers."
   },
   {
     "objectID": "teaching.html#teaching-profile",
     "href": "teaching.html#teaching-profile",
     "title": "Teaching",
     "section": "",
-    "text": "I enjoy teaching technical subjects that blend theory with real-world applications. My focus is on creating accessible, interactive learning experiences for diverse learners—whether in the classroom or across continents."
+    "text": "I enjoy teaching technical subjects that blend theory with real-world applications. My focus is on creating accessible, interactive learning experiences for diverse learners—whether in the classroom or across continents. I teach R programming, data analysis, statistical modeling, GIS, and scientific data visualization to undergraduate and postgraduate students and early-career researchers."
   },
   {
     "objectID": "teaching.html#workshops-trainings",
@@ -151,7 +151,7 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Hassan, M. L., Hoque, M. E., Alam, M. N., Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing — Continental Shelf Research, 105663. https://doi.org/10.1016/j.csr.2026.105663"
+    "text": "Hassan, M. L., Hoque, M. E., Alam, M. N., Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing. Continental Shelf Research, 105663.\nDOI: 10.1016/j.csr.2026.105663\n\n\nHasan, M., Hassan, L., Abdullah Al, M., Kamal, A. H. M., Idris, M. H., Hoque, M. Z., Alam, M. N., & Ali, A. (2024). Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh. Environmental Science and Pollution Research, 31(17), 25329–25341.\nDOI: 10.1007/s11356-024-32792-2 · PDF"
   },
   {
     "objectID": "research.html#section",
@@ -184,37 +184,37 @@
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "Md Nahin Alam",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "Bachelor of Science in Oceanography\nUniversity of Chittagong"
+    "text": "Satellite oceanography and ocean color remote sensing; phytoplankton dynamics and bloom phenology; ocean biogeochemistry and carbon cycling; Southern Ocean physics and climate dynamics; physical drivers of marine ecosystem variability; ocean biogeochemical modeling; integration of satellite observations, in situ measurements, and ocean model simulations."
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
-    "title": "Md Nahin Alam",
-    "section": "",
-    "text": "Bachelor of Science in Oceanography\nUniversity of Chittagong"
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\nM.S. in Oceanography, University of Chittagong, Bangladesh\nMay 2025 – May 2026\n\nThesis: Development of an Open-Source Python and R Package (PhenoPhyto) for Standardized Phytoplankton Phenology Detection from Ocean Color Remote Sensing Data\nSupervisor: Md. Enamul Hoque, Associate Professor\nCo-supervisor: Md. Atiqul Islam Mondal, Assistant Professor\n\nB.Sc. in Oceanography, University of Chittagong, Bangladesh\nJanuary 2019 – April 2025\n\nThesis: Assessing Phytoplankton Variability in Response to the Extreme Sea Surface Temperature in the Bay of Bengal: An Approach of Satellite Oceanography\nSupervisor: Md. Enamul Hoque, Associate Professor"
   },
   {
     "objectID": "cv.html#research-experience",
     "href": "cv.html#research-experience",
-    "title": "Md Nahin Alam",
+    "title": "Curriculum Vitae",
     "section": "Research Experience",
-    "text": "Research Experience\nResearch Assistant\nCenter for Advanced Research and Innovation (CARI)\nNovember 2024 – Present\n\nResponsibilities\n\nConduct data analysis using R and Python to support oceanographic research.\nPrepare research reports on marine environmental studies.\nParticipate in fieldwork for data collection in coastal regions."
+    "text": "Research Experience\n\nResearch Associate (Part-time, 5 hours/week)\nNovember 2024 – Present\n\nCenter for Advanced Research and Innovation (CARI), a non-governmental research center, Chattogram, Bangladesh\n\nAnalyze long-term satellite, reanalysis and model-derived datasets, including time-series, climatological, anomaly and phenology analyses.\nBuild analysis workflows in R, Python and GIS tools for environmental and climate data.\nProduce figures, technical documentation and reporting for research outputs and internal use.\nParticipate in coastal field visits, assisting with environmental data collection and technical support.\n\n\nResearch Assistant\nMarch 2019 – July 2020\n\nInstitute of Marine Sciences, University of Chittagong, Chattogram, Bangladesh\nPrincipal Investigator (PI): Professor Aysha Akhtar\nProject Title: Production of Acid Silages from Animal Wastes for Utilization in the Diet of Nile Tilapia (Oreochromis niloticus)\nFunding Agency: Research & Publication Cell, University of Chittagong, Chattogram, Bangladesh\n\nConducted field sampling, maintained experimental records, and assisted in laboratory work for a study on acid silages from animal wastes in Nile tilapia diet formulation.\nOrganized, cleaned, and processed experimental datasets for statistical analysis.\nPerformed hypothesis testing in R using t-tests, ANOVA, and chi-square tests, and contributed to the interpretation of research findings."
   },
   {
     "objectID": "cv.html#publications",
     "href": "cv.html#publications",
-    "title": "Md Nahin Alam",
+    "title": "Curriculum Vitae",
     "section": "Publications",
-    "text": "Publications\nCo-authored Article\nMehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, Md Nahin Alam, Ataher Ali (2024).\n“Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh.”\nEnviron Sci Pollut Res 31, 25329–25341 (2024).\nDOI: 10.1007/s11356-024-32792-2"
+    "text": "Publications\n\nHassan, M. L., Hoque, M. E., Alam, M. N., Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing. Continental Shelf Research, 105663. https://doi.org/10.1016/j.csr.2026.105663\nHasan, M., Hassan, L., Abdullah Al, M., Kamal, A. H. M., Idris, M. H., Hoque, M. Z., Alam, M. N., & Ali, A. (2024). Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh. Environmental Science and Pollution Research, 31(17), 25329–25341. https://doi.org/10.1007/s11356-024-32792-2"
   },
   {
     "objectID": "cv.html#technical-skills",
     "href": "cv.html#technical-skills",
-    "title": "Md Nahin Alam",
+    "title": "Curriculum Vitae",
     "section": "Technical Skills",
-    "text": "Technical Skills\nProgramming: R, Python, Google Earth Engine\nGIS/Remote Sensing: SeaDAS, QGIS, ArcGIS, ArcGIS Pro\nLanguages: Bengali (Native), English (Intermediate)"
+    "text": "Technical Skills\nProgramming: Python (Advanced: pandas, xarray, NumPy); R (Advanced: tidyverse, terra, sf, ncdf4); open-source package development (PhenoPhyto); Google Earth Engine; Linux.\nNumerical modeling: CROCO – regional model setup for the Bay of Bengal, grid and forcing preparation, simulation, output analysis.\nData: satellite, reanalysis and model-derived datasets; multi-decadal gridded time series; NetCDF handling.\nAnalysis: time-series and anomaly analysis, extreme-event detection, spatial correlation and hotspot analysis, wavelet analysis, climatological analysis, geostatistics, statistical analysis, data visualization.\nMachine learning: support vector machines; ML applied to environmental and oceanographic datasets.\nRemote sensing and GIS: SeaDAS, SNAP, ArcGIS Pro, QGIS.\nField and laboratory: coastal and marine fieldwork, water quality monitoring, sample and data collection."
   },
   {
     "objectID": "cv.html#achievements",
@@ -733,5 +733,117 @@
     "title": "Research",
     "section": "2022",
     "text": "2022\n\nConference Paper\nMehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, Nahin Alam, Ataher Ali (2022). Human interaction caused land cover changes of Chakaria Sundarban mangrove forest in Bangladesh: a fifty-years study (2022).\nPDF"
+  },
+  {
+    "objectID": "index.html#honors",
+    "href": "index.html#honors",
+    "title": "Md Nahin Alam",
+    "section": "",
+    "text": "James E. Cloern Early Career Publication Honor (2026), Association for the Sciences of Limnology and Oceanography (ASLO)\nNational Science and Technology (NST) Fellowship (FY 2025–2026), Ministry of Science and Technology, Bangladesh"
+  },
+  {
+    "objectID": "index.html#research-experience",
+    "href": "index.html#research-experience",
+    "title": "Md Nahin Alam",
+    "section": "",
+    "text": "I am a part-time Research Associate at the Center for Advanced Research and Innovation (CARI), Chattogram, where I:\n\nAnalyze long-term satellite, reanalysis and model-derived datasets, including time-series, climatological, anomaly and phenology analyses\nBuild analysis workflows in R, Python and GIS tools for environmental and climate data\nProduce figures, technical documentation and research reports\nTake part in coastal field visits and environmental data collection\n\nEarlier, I worked as a Research Assistant at the Institute of Marine Sciences, University of Chittagong (2019–2020)."
+  },
+  {
+    "objectID": "research.html#journal-articles",
+    "href": "research.html#journal-articles",
+    "title": "Research",
+    "section": "",
+    "text": "Hassan, M. L., Hoque, M. E., Alam, M. N., Ibrahim, M., AftabUddin, S., Rahman, M. F., & Al Mamun, A. (2026). Evaluation of phytoplankton phenology in the northern Bay of Bengal using ocean color remote sensing. Continental Shelf Research, 105663.\nDOI: 10.1016/j.csr.2026.105663\n\n\nHasan, M., Hassan, L., Abdullah Al, M., Kamal, A. H. M., Idris, M. H., Hoque, M. Z., Alam, M. N., & Ali, A. (2024). Human intervention caused massive destruction of the second largest mangrove forest, Chakaria Sundarbans, Bangladesh. Environmental Science and Pollution Research, 31(17), 25329–25341.\nDOI: 10.1007/s11356-024-32792-2 · PDF"
+  },
+  {
+    "objectID": "research.html#manuscripts-submitted-in-preparation",
+    "href": "research.html#manuscripts-submitted-in-preparation",
+    "title": "Research",
+    "section": "Manuscripts Submitted / In Preparation",
+    "text": "Manuscripts Submitted / In Preparation\n\nAlam, M. N., Nath, B., Yu, Z., Wang, Z., Abin, T., Mehjabin, S., Ibrahim, M., Shanto, M. R., Mim, Z., Mim, S., & Acharjee, S. (2026). Multi-parameter induced spatio-temporal variability analyses of six major cyclonic events (1991–2023) in the Bay of Bengal. Under review at Tropical Cyclone Research and Review.\n\n\nAlam, M. N., Hoque, M. E., & Hassan, M. L. (2026). Response of phytoplankton to extreme sea surface temperatures in the Bay of Bengal. In preparation."
+  },
+  {
+    "objectID": "research.html#software",
+    "href": "research.html#software",
+    "title": "Research",
+    "section": "Software",
+    "text": "Software\n\nPhenoPhyto — open-source Python and R package (2026)\nStandardized detection and visualization of phytoplankton bloom phenology from ocean color time series. Developed as my M.S. thesis work to address inconsistent phenology metric definitions across studies.\nPhenoPhyto on PyPI"
+  },
+  {
+    "objectID": "research.html#conference-presentations",
+    "href": "research.html#conference-presentations",
+    "title": "Research",
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\n\nPaper presentation\nAlam, M. N., Hoque, M. E., Hassan, M. L., & Das, M. K. (2026). PhenoPhyto: a Python and R package for automated detection and visualization of phytoplankton bloom phenology. World Ocean Science Congress 2026, CSIR-NIO, Goa, India.\n\n\nPaper presentation\nAlam, M. N., Hoque, M. E., & Hassan, M. L. (2026). Assessing phytoplankton variability in response to the extreme sea surface temperature in the Bay of Bengal: an approach of satellite oceanography. ASLO-SIL Joint Meeting, Montreal, Canada.\n\n\nPoster presentation\nHassan, M. L., Hoque, M. E., Alam, M. N., & Ibrahim, M. (2024). Understanding fishing prospects: satellite-based evaluation of phytoplankton phenology in the northern Bay of Bengal. ICO 2024: International Conference on Oceanography, Bangladesh Oceanographic Research Institute.\nPDF\n\n\nConference paper\nMehedi Hasan, Leion Hassan, Mamun Abdullah Al, Abu Hena Mustafa Kamal, Mohd Hanafi Idris, Muhammad Ziaul Hoque, Riffat Mahmood, Nahin Alam, Ataher Ali (2022). Human interaction caused land cover changes of Chakaria Sundarban mangrove forest in Bangladesh: a fifty-years study.\nPDF"
+  },
+  {
+    "objectID": "cv.html#research-interests",
+    "href": "cv.html#research-interests",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Satellite oceanography and ocean color remote sensing; phytoplankton dynamics and bloom phenology; ocean biogeochemistry and carbon cycling; Southern Ocean physics and climate dynamics; physical drivers of marine ecosystem variability; ocean biogeochemical modeling; integration of satellite observations, in situ measurements, and ocean model simulations."
+  },
+  {
+    "objectID": "cv.html#manuscripts-submitted-in-preparation",
+    "href": "cv.html#manuscripts-submitted-in-preparation",
+    "title": "Curriculum Vitae",
+    "section": "Manuscripts Submitted / In Preparation",
+    "text": "Manuscripts Submitted / In Preparation\n\nAlam, M. N., Nath, B., Yu, Z., Wang, Z., Abin, T., Mehjabin, S., Ibrahim, M., Shanto, M. R., Mim, Z., Mim, S., & Acharjee, S. (2026). Multi-Parameter Induced Spatio-Temporal Variability Analyses of Six Major Cyclonic Events (1991–2023) in the Bay of Bengal. [Under review at Tropical Cyclone Research and Review].\nAlam, M. N., Hoque, M. E., & Hassan, M. L. (2026). Response of phytoplankton to extreme sea surface temperatures in the Bay of Bengal. [In preparation]."
+  },
+  {
+    "objectID": "cv.html#conference-presentations",
+    "href": "cv.html#conference-presentations",
+    "title": "Curriculum Vitae",
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\n\nAlam, M. N., Hoque, M. E., Hassan, M. L., & Das, M. K. (2026). PhenoPhyto: a Python and R package for automated detection and visualization of phytoplankton bloom phenology. World Ocean Science Congress 2026, CSIR-NIO, Goa, India. Paper presentation.\nAlam, M. N., Hoque, M. E., & Hassan, M. L. (2026). Assessing phytoplankton variability in response to the extreme sea surface temperature in the Bay of Bengal: an approach of satellite oceanography. ASLO-SIL Joint Meeting, Montreal, Canada. Paper presentation.\nHassan, M. L., Hoque, M. E., Alam, M. N., & Ibrahim, M. (2024). Understanding fishing prospects: satellite-based evaluation of phytoplankton phenology in the northern Bay of Bengal. ICO 2024, Bangladesh Oceanographic Research Institute. Poster presentation."
+  },
+  {
+    "objectID": "cv.html#computer-software",
+    "href": "cv.html#computer-software",
+    "title": "Curriculum Vitae",
+    "section": "Computer Software",
+    "text": "Computer Software\n\nPhenoPhyto – open-source Python and R package\n2026\n\nStandardized detection and visualization of phytoplankton bloom phenology from ocean color time series, developed as M.S. thesis work to address inconsistent phenology metric definitions across studies. Available at https://pypi.org/project/PhenoPhyto."
+  },
+  {
+    "objectID": "cv.html#teaching-experience",
+    "href": "cv.html#teaching-experience",
+    "title": "Curriculum Vitae",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\nResource Person (Part-time, 6 hours/week)\nJanuary 2026 – Present\n\nNational Union of Research Organization, Dhaka, Bangladesh\n\nConducted 15 training sessions for 30 participants, including undergraduate and postgraduate students and early-career researchers, covering R programming, data analysis, statistical modeling, and data visualization.\nGuided participants in applying R to research datasets through hands-on exercises.\n\n\nResource Person (Part-time, 4 hours/week)\nJanuary 2026 – August 2026\n\nHydro-Climate and Ocean Centre, Dhaka, Bangladesh\n\nConducted 13 training sessions for 20 participants, covering R programming, hydroclimatic and oceanographic data analysis, GIS, and scientific data visualization.\nGuided participants in processing NetCDF, GeoTIFF, and CSV datasets, performing spatiotemporal analysis, and conducting hands-on research projects using real-world datasets.\n\n\nTrainer\nAugust 2023\n\nFaculty of Marine Sciences and Fisheries, University of Chittagong\n\nTrained 15 undergraduate and graduate students through 12 classes on data analysis, scientific visualization, and spatial mapping using R and ArcGIS Pro.\nProvided practical demonstrations and exercises on the application of programming and GIS tools in marine science research.\n\n\nGraduate Mentor\nFebruary 2023\n\nDepartment of Aquaculture, Chittagong Veterinary and Animal Sciences University\n\nMentored 10 Master’s students in R programming, with a focus on environmental data processing, statistical analysis, and visualization.\nAssisted students in applying R to their research datasets through practical exercises and individual guidance."
+  },
+  {
+    "objectID": "cv.html#numerical-modeling-and-computational-training",
+    "href": "cv.html#numerical-modeling-and-computational-training",
+    "title": "Curriculum Vitae",
+    "section": "Numerical Modeling and Computational Training",
+    "text": "Numerical Modeling and Computational Training\n\nFundamentals of Ocean Forecasting\n27 July 2026 – 20 September 2026\n\nLed by the ICMPA-UNESCO Chair (Université d’Abomey-Calavi, Benin) and the Gulf of Guinea Ocean Sciences Summer School (GGOSSS) in collaboration with the OceanPrediction DCC\n\nOceanic Regional Modeling with CROCO-ROMS\nNovember 2024\n\nInstitutional Quality Assurance Cell (IQAC), University of Chittagong – in person\n\nOcean Numerical Modelling and AI/ML Applications to Earth Sciences\nOctober 2025\n\nInternational Training Centre for Operational Oceanography (ITCOocean), India\n\nVisualization of Oceanographic Data using Open-Source Tools\nSeptember 2025\n\nInternational Training Centre for Operational Oceanography (ITCOocean), India\n\nAdvanced Statistical Techniques for Environment and Geoscience\nAugust 2025\n\nDepartment of Oceanography, University of Chittagong – in person\n\nCS106A Programming Methodologies\nApril – June 2024\n\nStanford University"
+  },
+  {
+    "objectID": "cv.html#awards-and-service",
+    "href": "cv.html#awards-and-service",
+    "title": "Curriculum Vitae",
+    "section": "Awards and Service",
+    "text": "Awards and Service\n\nJames E. Cloern Early Career Publication Honor\n2026\n\nAssociation for the Sciences of Limnology and Oceanography (ASLO)\n\nNational Science and Technology (NST) Fellowship\nFY 2025–2026\n\nMinistry of Science and Technology, Bangladesh\n\nGeneral Secretary\nNovember 2023 – November 2025\n\nChittagong University Nature Club (CUNC)"
+  },
+  {
+    "objectID": "cv.html#additional-certifications",
+    "href": "cv.html#additional-certifications",
+    "title": "Curriculum Vitae",
+    "section": "Additional Certifications",
+    "text": "Additional Certifications\nIntroduction to Remote Sensing, Geo University (2021); Introduction to Lidar, NOAA (2020); Python Programming, DataCamp (2023); R Essentials, IBM (2020); Cartography, ESRI (2024)."
+  },
+  {
+    "objectID": "cv.html#references",
+    "href": "cv.html#references",
+    "title": "Curriculum Vitae",
+    "section": "References",
+    "text": "References\nAvailable upon request."
+  },
+  {
+    "objectID": "teaching.html#teaching-experience",
+    "href": "teaching.html#teaching-experience",
+    "title": "Teaching",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\n📍 Resource Person — National Union of Research Organization, Dhaka\nPeriod: January 2026 – Present (part-time, 6 hours/week)\nAudience: Undergraduate and postgraduate students, early-career researchers\nFocus: R programming, data analysis, statistical modeling, data visualization\n\nConducted 15 training sessions for 30 participants.\nGuided participants in applying R to research datasets through hands-on exercises.\n\n\n\n🌊 Resource Person — Hydro-Climate and Ocean Centre, Dhaka\nPeriod: January 2026 – August 2026 (part-time, 4 hours/week)\nFocus: R programming, hydroclimatic and oceanographic data analysis, GIS, scientific data visualization\n\nConducted 13 training sessions for 20 participants.\nGuided participants in processing NetCDF, GeoTIFF and CSV datasets, performing spatiotemporal analysis, and conducting hands-on research projects using real-world datasets.\n\n\n\n🌍 Trainer — Faculty of Marine Sciences and Fisheries (FMSF), University of Chittagong\nPeriod: August 2023\nAudience: Undergraduate and graduate students\nFocus: Data analysis, scientific visualization, and spatial mapping using R and ArcGIS Pro\n\nTrained 15 students through 12 classes.\nProvided practical demonstrations and exercises on applying programming and GIS tools in marine science research.\n\n\n\n📍 Graduate Mentor — Department of Aquaculture, Chattogram Veterinary and Animal Sciences University (CVASU)\nPeriod: February 2023\nAudience: Master’s students\nFocus: R programming for environmental data processing, statistical analysis, and visualization\n\nMentored 10 Master’s students in R programming.\nAssisted students in applying R to their own research datasets through practical exercises and individual guidance.\n\n\n\n🌐 Online Teaching\nTopic: R for Beginners, Data Cleaning, and Visual Communication\nFormat: Online sessions with international participants\nAudience: Learners from Europe, Southeast Asia, and North America\nFocus: Personalized training, live coding, reproducibility"
   }
 ]
